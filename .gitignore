@@ -1,0 +1,22 @@
+# Gradle / Android build outputs
+.gradle/
+.gradle-user-home/
+.kotlin/
+build/
+*/build/
+
+# Local machine configuration
+local.properties
+
+# Native build outputs
+.cxx/
+*/.cxx/
+.externalNativeBuild/
+
+# IDE / OS files
+.idea/
+*.iml
+.DS_Store
+
+# Local Codex scratch data
+.codex-temp/
